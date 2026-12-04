@@ -1,0 +1,147 @@
+
+{
+  "funcionalidadesImplementadas": [
+    {
+      "nome": "Página inicial",
+      "tipo": "Interface",
+      "descricao": "Apresenta o SquadHub, seus objetivos e um acesso direto ao Lobby."
+    },
+    {
+      "nome": "Animação de fundo",
+      "tipo": "Interação",
+      "descricao": "Efeito de céu estrelado criado com Canvas, com movimento, redimensionamento e respeito à preferência por movimento reduzido."
+    },
+    {
+      "nome": "Navegação entre páginas",
+      "tipo": "Funcionalidade",
+      "descricao": "Navegação entre as páginas implementadas utilizando React Router DOM."
+    },
+    {
+      "nome": "Menu lateral compartilhado",
+      "tipo": "Componente",
+      "descricao": "Menu reutilizado entre páginas, com abertura, fechamento animado, indicação da página atual e adaptação para telas menores."
+    },
+    {
+      "nome": "Interface de Login",
+      "tipo": "Funcionalidade",
+      "descricao": "Formulário demonstrativo com validação de e-mail e senha, mensagens de erro e verificação de credenciais fixas."
+    },
+    {
+      "nome": "Interface de Cadastro",
+      "tipo": "Funcionalidade",
+      "descricao": "Formulário com gerenciamento de campos, validação de dados e confirmação demonstrativa de cadastro."
+    },
+    {
+      "nome": "Validação de senha",
+      "tipo": "Interação",
+      "descricao": "Verifica o tamanho mínimo, letras maiúsculas e minúsculas, números e caracteres especiais."
+    },
+    {
+      "nome": "Confirmação de senha",
+      "tipo": "Interação",
+      "descricao": "Compara os campos de senha e apresenta mensagens indicando se os valores coincidem."
+    },
+    {
+      "nome": "Lobbies sugeridos por jogo",
+      "tipo": "Funcionalidade",
+      "descricao": "Carrega jogos e salas de um arquivo JSON local e atualiza a interface com os dados recebidos."
+    },
+    {
+      "nome": "Renderização dinâmica de jogos",
+      "tipo": "Funcionalidade",
+      "descricao": "Utiliza map() para gerar automaticamente as seções de jogos a partir dos dados disponíveis."
+    },
+    {
+      "nome": "Renderização dinâmica de salas",
+      "tipo": "Funcionalidade",
+      "descricao": "Gera os cards de cada lobby com nome, quantidade de jogadores, capacidade, categoria, plataforma e participantes."
+    },
+    {
+      "nome": "Ranking da comunidade",
+      "tipo": "Funcionalidade",
+      "descricao": "Carrega jogadores de um arquivo JSON, calcula suas pontuações e organiza automaticamente as posições do ranking."
+    },
+    {
+      "nome": "Cálculo de pontuação",
+      "tipo": "Funcionalidade",
+      "descricao": "Calcula a pontuação demonstrativa dos jogadores com base na quantidade de vitórias."
+    },
+    {
+      "nome": "Componentização do Lobby",
+      "tipo": "Arquitetura",
+      "descricao": "Divide a interface em componentes independentes e reutilizáveis, facilitando manutenção e evolução."
+    },
+    {
+      "nome": "Componentes reutilizáveis",
+      "tipo": "Arquitetura",
+      "descricao": "Utiliza elementos compartilhados, como menu lateral, campos de formulário e rodapé, evitando repetição de código."
+    },
+    {
+      "nome": "Layout responsivo",
+      "tipo": "Interface",
+      "descricao": "Adapta páginas, formulários, grades e componentes a diferentes tamanhos de tela."
+    },
+    {
+      "nome": "Animações de entrada",
+      "tipo": "Interação",
+      "descricao": "Aplica animações de entrada e revelação de elementos durante a navegação e rolagem."
+    },
+    {
+      "nome": "Acessibilidade de interface",
+      "tipo": "Funcionalidade",
+      "descricao": "Inclui identificação de campos, mensagens de validação, controle de foco, navegação por teclado e atributos de acessibilidade."
+    }
+  ],
+  "funcionalidadesFuturas": [
+    {
+      "nome": "Comunidade",
+      "tipo": "Funcionalidade",
+      "descricao": "Perfis personalizados, sistema de amizade, busca de jogadores por jogo, nível e plataforma e chat."
+    },
+    {
+      "nome": "Gerenciamento de lobbies",
+      "tipo": "Funcionalidade",
+      "descricao": "Criação, edição, entrada por código, convites e gerenciamento de participantes."
+    },
+    {
+      "nome": "Filtros de busca",
+      "tipo": "Funcionalidade",
+      "descricao": "Filtros para encontrar jogadores e lobbies de acordo com preferências."
+    },
+    {
+      "nome": "Estatísticas reais",
+      "tipo": "Funcionalidade",
+      "descricao": "Histórico de partidas, estatísticas e ranking baseados em dados reais."
+    },
+    {
+      "nome": "Integração com APIs de jogos",
+      "tipo": "Integração",
+      "descricao": "Conexão com serviços externos para obter informações atualizadas dos jogos e jogadores."
+    },
+    {
+      "nome": "Inteligência artificial",
+      "tipo": "Funcionalidade",
+      "descricao": "Recomendação de jogadores compatíveis, sugestões de equipes, análise de desempenho e moderação."
+    },
+    {
+      "nome": "Autenticação real",
+      "tipo": "Integração",
+      "descricao": "Sistema de criação de contas, login e gerenciamento de sessões de usuários."
+    },
+    {
+      "nome": "Banco de dados",
+      "tipo": "Infraestrutura",
+      "descricao": "Armazenamento persistente de usuários, partidas, lobbies e demais informações da plataforma."
+    },
+    {
+      "nome": "Atualização em tempo real",
+      "tipo": "Infraestrutura",
+      "descricao": "Sincronização de jogadores online, participantes e atividades dos lobbies."
+    },
+    {
+      "nome": "Segurança e privacidade",
+      "tipo": "Infraestrutura",
+      "descricao": "Implementação de mecanismos de proteção de contas, dados e informações dos usuários."
+    }
+  ]
+}

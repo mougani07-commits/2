@@ -1,0 +1,58 @@
+{
+  "tecnologias": [
+    {
+      "nome": "React",
+      "versao": "19",
+      "descricao": "Biblioteca JavaScript utilizada para construir a interface por meio de componentes reutilizáveis."
+    },
+    {
+      "nome": "JavaScript",
+      "categoria": "Linguagem de programação",
+      "versao": "ES6+",
+      "descricao": "Linguagem utilizada para implementar a lógica, interatividade e funcionalidades da aplicação."
+    },
+    {
+      "nome": "Tailwind CSS",
+      "categoria": "Framework CSS",
+      "versao": "4",
+      "descricao": "Framework utilizado para estilizar os componentes e construir layouts responsivos."
+    },
+    {
+      "nome": "Vite",
+      "categoria": "Ferramenta de desenvolvimento",
+      "versao": "8",
+      "descricao": "Ferramenta utilizada para iniciar o servidor de desenvolvimento e gerar a versão de produção."
+    },
+    {
+      "nome": "React Router DOM",
+      "categoria": "Biblioteca de navegação",
+      "versao": "7",
+      "descricao": "Biblioteca utilizada para gerenciar a navegação entre as páginas da aplicação."
+    },
+    {
+      "nome": "Google Fonts",
+      "categoria": "Tipografia",
+      "versao": null,
+      "descricao": "Serviço utilizado para disponibilizar a família tipográfica Fredoka."
+    },
+    {
+      "nome": "Git",
+      "categoria": "Controle de versão",
+      "versao": null,
+      "descricao": "Utilizado para controlar o histórico de alterações do código-fonte."
+    },
+    {
+      "nome": "GitHub",
+      "categoria": "Hospedagem de código",
+      "versao": null,
+      "descricao": "Plataforma utilizada para hospedar o repositório e colaborar no desenvolvimento."
+    },
+    {
+      "nome": "Figma",
+      "categoria": "Prototipação Inicial",
+      "versao": null,
+      "descricao": "Ferramenta utilizada para elaborar wireframes e protótipos visuais do projeto."
+    }
+
+  ]
+}

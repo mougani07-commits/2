@@ -1,0 +1,20 @@
+{
+  "jogadores": [
+    { "id": "1", "nick": "zNinja" },
+    { "id": "2", "nick": "Lukz" },
+    { "id": "3", "nick": "M4thz" },
+    { "id": "4", "nick": "CarolFPS" },
+    { "id": "5", "nick": "iTzGabs" }
+  ],
+  "estatisticas": [
+    { "id": "1", "jogadorId": "1", "jogo": "cs", "rank": "Global Elite", "horasJogadas": 1250, "partidas": 1800, "vitorias": 1020 },
+    { "id": "2", "jogadorId": "5", "jogo": "cs", "rank": "Gold Nova 3", "horasJogadas": 310, "partidas": 420, "vitorias": 190 },
+    { "id": "3", "jogadorId": "4", "jogo": "cs", "rank": "Master Guardian 2", "horasJogadas": 640, "partidas": 900, "vitorias": 480 },
+    { "id": "4", "jogadorId": "3", "jogo": "valorant", "rank": "Ouro 2", "horasJogadas": 320, "partidas": 410, "vitorias": 215 },
+    { "id": "5", "jogadorId": "4", "jogo": "valorant", "rank": "Platina 1", "horasJogadas": 540, "partidas": 700, "vitorias": 385 },
+    { "id": "6", "jogadorId": "1", "jogo": "valorant", "rank": "Diamante 3", "horasJogadas": 780, "partidas": 1000, "vitorias": 560 },
+    { "id": "7", "jogadorId": "2", "jogo": "fc", "rank": "Divisão 1", "horasJogadas": 410, "partidas": 600, "vitorias": 360 },
+    { "id": "8", "jogadorId": "3", "jogo": "fc", "rank": "Divisão 4", "horasJogadas": 210, "partidas": 320, "vitorias": 150 },
+    { "id": "9", "jogadorId": "5", "jogo": "fc", "rank": "Divisão 6", "horasJogadas": 95, "partidas": 140, "vitorias": 60 }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "arquitetura": [
+    {
+      "nome": "Pages",
+      "tipo": "Pasta",
+      "descricao": "Armazena as páginas da aplicação."
+    },
+    {
+      "nome": "Components",
+      "tipo": "Pasta",
+      "descricao": "Armazena componentes reutilizáveis da interface."
+    },
+    {
+      "nome": "Assets",
+      "tipo": "Pasta",
+      "descricao": "Armazena imagens, logos e outros recursos visuais."
+    },
+    {
+      "nome": "Data",
+      "tipo": "Pasta",
+      "descricao": "Armazena arquivos com dados locais em JSON."
+    },
+    {
+      "nome": "App.jsx",
+      "tipo": "Arquivo",
+      "descricao": "Centraliza as rotas e a navegação entre as páginas."
+    },
+    {
+      "nome": "package.json",
+      "tipo": "Arquivo",
+      "descricao": "Registra as dependências, informações e scripts do projeto."
+    },
+    {
+      "nome": "React Router DOM",
+      "tipo": "Pacote",
+      "descricao": "Gerencia a navegação entre as páginas sem recarregar o site."
+    },
+    {
+      "nome": "Tailwind CSS",
+      "tipo": "Pacote",
+      "descricao": "Permite estilizar a interface utilizando classes utilitárias."
+    },
+    {
+      "nome": "React Hooks",
+      "tipo": "Recurso",
+      "descricao": "Permitem gerenciar estados, efeitos e referências nos componentes."
+    },
+    {
+      "nome": "Fetch API",
+      "tipo": "Recurso",
+      "descricao": "Carrega os dados locais dos jogadores para montar o ranking da comunidade."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", sans-serif;
+  --animate-lobby-entrada: lobby-surgir-de-baixo 650ms ease-out both;
+  --animate-conteudo-revelar-lateral: revelar-da-direita linear both;
+}
+
+@keyframes lobby-surgir-de-baixo {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes revelar-da-direita {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@utility revelar-ao-rolar {
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: var(--animate-conteudo-revelar-lateral);
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+}
+
+body {
+  font-family: "Fredoka", sans-serif;
+}
+
+.fundo-lobby {
+  background-color: #0b0b0f;
+  background-image:
+    radial-gradient(circle at 100% 50%, rgba(153, 30, 197, .22), transparent 55%),
+    radial-gradient(circle at 0 100%, rgba(120, 15, 170, .16), transparent 40%);
+}

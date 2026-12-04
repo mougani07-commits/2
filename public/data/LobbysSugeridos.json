@@ -1,0 +1,125 @@
+
+{
+  "configuracao": {
+    "botaoLobby": {
+      "rotulo": "Em breve",
+      "destino": "/em-breve"
+    }
+  },
+  "jogos": [
+    {
+      "id": "fc",
+      "nome": "EA SPORTS FC",
+      "sigla": "FC",
+      "descricao": "Monte seu time e entre em campo",
+      "icone": "♧",
+      "tema": "fc",
+      "quantidadeLobbies": 4,
+      "salas": [
+        {
+          "id": "fc-elite",
+          "nome": "Rumo ao Elite",
+          "jogadores": 4,
+          "capacidade": 10,
+          "categoria": "Ranked",
+          "plataforma": "PC / Console",
+          "participantes": ["J", "M", "R"]
+        },
+        {
+          "id": "fc-casual",
+          "nome": "Casual / Diversão",
+          "jogadores": 7,
+          "capacidade": 10,
+          "categoria": "Casual",
+          "plataforma": "PC / Console",
+          "participantes": ["A", "L", "C"]
+        },
+        {
+          "id": "fc-clubs",
+          "nome": "Pro Clubs",
+          "jogadores": 3,
+          "capacidade": 10,
+          "categoria": "Pro Clubs",
+          "plataforma": "Console",
+          "participantes": ["P", "G", "T"]
+        }
+      ]
+    },
+    {
+      "id": "cs",
+      "nome": "Counter-Strike 2",
+      "sigla": "CS2",
+      "descricao": "Tática, estratégia e muita ação",
+      "icone": "⊕",
+      "tema": "cs",
+      "quantidadeLobbies": 3,
+      "salas": [
+        {
+          "id": "cs-ranked",
+          "nome": "Competitivo",
+          "jogadores": 5,
+          "capacidade": 10,
+          "categoria": "Ranked",
+          "plataforma": "PC",
+          "participantes": ["N", "F", "R"]
+        },
+        {
+          "id": "cs-casual",
+          "nome": "Casual / Diversão",
+          "jogadores": 8,
+          "capacidade": 10,
+          "categoria": "Casual",
+          "plataforma": "PC",
+          "participantes": ["C", "V", "J"]
+        },
+        {
+          "id": "cs-training",
+          "nome": "Aula / Treino",
+          "jogadores": 4,
+          "capacidade": 10,
+          "categoria": "Treino",
+          "plataforma": "PC",
+          "participantes": ["G", "H", "M"]
+        }
+      ]
+    },
+    {
+      "id": "valorant",
+      "nome": "VALORANT",
+      "sigla": "V",
+      "descricao": "Coordenação e habilidade em equipe",
+      "icone": "ϟ",
+      "tema": "valorant",
+      "quantidadeLobbies": 3,
+      "salas": [
+        {
+          "id": "valorant-ranked",
+          "nome": "Ranked",
+          "jogadores": 6,
+          "capacidade": 10,
+          "categoria": "Ranked",
+          "plataforma": "PC",
+          "participantes": ["A", "M", "V"]
+        },
+        {
+          "id": "valorant-casual",
+          "nome": "Casual / Diversão",
+          "jogadores": 4,
+          "capacidade": 10,
+          "categoria": "Casual",
+          "plataforma": "PC",
+          "participantes": ["R", "S", "T"]
+        },
+        {
+          "id": "valorant-training",
+          "nome": "Treino e Evolução",
+          "jogadores": 3,
+          "capacidade": 10,
+          "categoria": "Treino",
+          "plataforma": "PC",
+          "participantes": ["J", "D", "L"]
+        }
+      ]
+    }
+  ]
+}
